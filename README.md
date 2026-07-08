@@ -1,5 +1,5 @@
 # Todo DevOps
-Cette application est un projet d’apprentissage DevOps.
+Cette application permet d’apprendre les bases de Git et du DevOps.
 ## Objectif
 L’objectif est de comprendre les bases de Git, des branches, des commits et de la collaboration dans
 un projet logiciel.
